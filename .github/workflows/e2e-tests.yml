@@ -16,9 +16,9 @@ jobs:
         browser: [chromium]
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
-      - uses: actions/setup-node@v6 # v4.0.2
+      - uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24'
           cache: 'npm'
@@ -54,9 +54,9 @@ jobs:
         shard: [1/4, 2/4, 3/4, 4/4]
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
-      - uses: actions/setup-node@v6 # v4.0.2
+      - uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24'
           cache: 'npm'
@@ -95,9 +95,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
-      - uses: actions/setup-node@v6 # v4.0.2
+      - uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24'
           cache: 'npm'
@@ -128,9 +128,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
-      - uses: actions/setup-node@v6 # v4.0.2
+      - uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24'
           cache: 'npm'
@@ -167,9 +167,9 @@ jobs:
         device: [mobile-chrome, mobile-safari, tablet]
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
-      - uses: actions/setup-node@v6 # v4.0.2
+      - uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24'
           cache: 'npm'
@@ -226,7 +226,7 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
       - uses: actions/download-artifact@v8 # v4.1.7
         with:

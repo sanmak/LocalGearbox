@@ -24,10 +24,10 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6 # v4.0.2
+        uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24.x'
           cache: 'npm'
@@ -50,10 +50,10 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6 # v4.0.2
+        uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24.x'
           cache: 'npm'
@@ -75,10 +75,10 @@ jobs:
       CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6 # v4.0.2
+        uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24.x'
           cache: 'npm'
@@ -91,7 +91,7 @@ jobs:
 
       - name: Upload coverage reports to Codecov
         if: env.CODECOV_TOKEN != ''
-        uses: codecov/codecov-action@v5 # v5.5.1
+        uses: codecov/codecov-action@v7 # v5.5.1
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: ./coverage/lcov.info
@@ -108,10 +108,10 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6 # v4.0.2
+        uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24.x'
           cache: 'npm'
@@ -143,10 +143,10 @@ jobs:
     needs: [lint, type-check, test, security]
 
     steps:
-      - uses: actions/checkout@v6 # v4.1.1
+      - uses: actions/checkout@v7 # v4.1.1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6 # v4.0.2
+        uses: actions/setup-node@v7 # v4.0.2
         with:
           node-version: '24.x'
           cache: 'npm'
